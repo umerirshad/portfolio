@@ -1,65 +1,122 @@
 [
   {
-    "image": "assets/images/recoveryourmoney.png",
-    "title": "Recover Your Money",
-    "desc": "Responsive WordPress website converted from Figma design using Elementor Pro with modern animations and user-friendly interface. Features include custom forms, payment integration, and mobile optimization.",
-    "tools": ["Elementor Pro", "Figma to WordPpress", "Responsive Design", "Speed Optimization"],
-    "projecturl": "https://recoveryourmoney.com"
+    "image": "assets/images/spotapark.png",
+    "title": "Spot-A-Park",
+    "overview": "Parking reservation platform with customer booking, extension, and vendor workflows.",
+    "contributions": "Contributed to the car parking reservation system with automated SMS notifications, check-in tracking, no-show cancellation, Stripe-powered booking extensions, and role-based vendor dashboards.",
+    "features": ["Parking reservations", "Check-in tracking", "No-show cancellation", "Stripe booking extensions", "Twilio SMS notifications", "Vendor dashboards"],
+    "tools": ["WordPress", "PHP", "Stripe API", "Twilio API"],
+    "projecturl": "https://spotapark.co/"
   },
   {
-    "image": "assets/images/whenigettoprison.png",
-    "title": "When I Get To Prison",
-    "desc": "User directory platform with frontend post submission, custom profile pages, and advanced search functionality using ACF and custom coding. Includes user authentication and content management.",
-    "tools": ["ACF Pro", "PHP", "jQuery", "Custom Development", "User Directory"],
-    "projecturl": "https://whenigetoprison.com"
+    "image": null,
+    "title": "Custom Video Library",
+    "ownership": "CodesFix team project",
+    "overview": "Custom media library plugin for gated video and audio content across multiple sources.",
+    "contributions": "Contributed to the custom plugin, media content type, access-control rules, shortcodes, playback progress tracking, wishlist storage, and server-side media streaming support.",
+    "features": ["YouTube, Vimeo, and self-hosted media", "Drive and Dropbox streaming", "WooCommerce access controls", "AJAX playback progress", "Wishlists"],
+    "tools": ["Custom PHP Plugin", "ACF", "WooCommerce", "WooCommerce Subscriptions", "WooCommerce Memberships", "JavaScript", "REST API"],
+    "githuburl": "https://github.com/codesfix-official/custom-video-library"
   },
   {
-    "image": "assets/images/fretstraps.webp",
-    "title": "Fretstraps Video Platform",
-    "desc": "Video management platform with Vimeo API integration, YouTube-style playlists, and custom registration system with unique access codes. Features video streaming and user progress tracking.",
-    "tools": ["Vimeo API", "Custom Plugin", "JavaScript", "SCSS", "PHP"],
-    "projecturl": "https://www.fretstraps.com/"
+    "image": null,
+    "title": "Vision2Impact Custom Plugin",
+    "ownership": "CodesFix team project",
+    "overview": "Custom WordPress plugin for gated orientation content, licensing, LMS progress, and resource management.",
+    "contributions": "Contributed to the orientation-video gate, role-based Google Sheets cloning, LMS progress profile, license approval flow, and resource custom post types.",
+    "features": ["Orientation-video gate", "Role-based Google Sheets cloning", "LMS progress profile", "License approval", "Resource custom post types"],
+    "tools": ["PHP", "Google Sheets API", "JavaScript", "Custom WordPress Plugin"],
+    "githuburl": "https://github.com/codesfix-official/vision-impact-solutions"
+  },
+  {
+    "image": null,
+    "title": "WooCommerce Subscription File Submission System",
+    "overview": "Custom subscription-based file submission system with usage tracking and customer dashboards.",
+    "contributions": "Contributed to the custom WooCommerce plugin for subscription upload limits, paid additional uploads, usage tracking, customer dashboards, and admin submission management.",
+    "features": ["Subscription upload limits", "Paid additional uploads", "Usage tracking", "Customer dashboards", "Admin submission management"],
+    "tools": ["PHP", "MySQL", "WooCommerce", "WooCommerce Subscriptions", "AJAX"]
+  },
+  {
+    "image": null,
+    "title": "BloomNet WooCommerce Integration",
+    "status": "In Development",
+    "overview": "Ongoing custom WooCommerce integration work for florist order routing and delivery workflows.",
+    "contributions": "Contributing to the custom WooCommerce integration plugin. The resume documents this work as in development; completed functionality is not represented as production-ready in this portfolio.",
+    "implementedFeatures": ["Custom WooCommerce integration plugin development is in progress"],
+    "plannedFeatures": ["Florist order routing", "Delivery workflows", "BloomNet API connectivity", "Administrative configuration"],
+    "features": ["Custom WooCommerce integration plugin in development"],
+    "tools": ["PHP", "WooCommerce", "BloomNet API"]
   },
   {
     "image": "assets/images/block-guides.webp",
     "title": "Block Guides",
-    "desc": "Complete WooCommerce solution with custom payment gateway integration, inventory management, and mobile-responsive design. Includes advanced product filtering and checkout optimization.",
-    "tools": ["WooCommerce", "FunnelKit", "Payment Gateways", "PHP", "CSS3", "jQuery"],
+    "overview": "Paid-content WordPress site built from Figma with WooCommerce subscription and membership access.",
+    "contributions": "Contributed to the responsive WordPress build, WooCommerce Subscriptions and Memberships configuration, ACF content sections, Sketchfab embeds, and FunnelKit checkout customization.",
+    "features": ["Subscription billing", "Membership-based content restrictions", "Custom download limits", "ACF content sections", "FunnelKit checkout"],
+    "tools": ["Elementor Pro", "WooCommerce", "WooCommerce Subscriptions", "WooCommerce Memberships", "ACF", "PHP", "FunnelKit"],
     "projecturl": "https://blockguides.net/"
   },
   {
-    "image": "assets/images/norfleat.webp",
-    "title": "Logistics & Driver Management",
-    "desc": "Built a website for Norfleet Transportation, a logistics company, featuring an application system for drivers.",
-    "tools": ["Elementor Pro", "Contact Form-7", "Responsive Design"],
-    "projecturl": "https://norfleettransportation.com/"
+    "image": "assets/images/fretstraps.webp",
+    "title": "Fretstraps",
+    "overview": "Video lesson platform with Vimeo-powered content and invitation-only access management.",
+    "contributions": "Contributed to the ACF and Vimeo API video lesson playlist, and developed invitation codes with CSV export for controlled registration.",
+    "features": ["Video lesson playlists", "Vimeo API integration", "Invitation-only registration", "Unique access codes", "CSV export"],
+    "tools": ["ACF", "Vimeo API", "Custom WordPress Plugin", "PHP", "JavaScript"],
+    "projecturl": "https://fretstraps.com/"
   },
   {
-    "image": "assets/images/painmanagementroc.png",
-    "title": "Pain Management Acupuncture",
-    "desc": "Developed a website for PainManagementROC, offering chiropractic and acupuncture services. Focused on creating a clean, informative site to help clients learn about treatments and book appointments easily.",
-    "tools": ["Elementor Pro","Newsletter", "Responsive Design", "Booking System"],
-    "projecturl": "https://www.painmanagementroc.com/"
+    "image": "assets/images/whenigettoprison.png",
+    "title": "When I Get To Prison",
+    "overview": "Searchable user directory with frontend story submission, editing, and visibility controls.",
+    "contributions": "Contributed to the searchable directory, frontend story workflows, custom post types, ACF-powered profiles, and role-based user access.",
+    "features": ["Searchable user directory", "Frontend story submission", "Editing and visibility controls", "Custom profiles", "Role-based access"],
+    "tools": ["Ultimate Member", "ACF", "Elementor", "PHP", "JavaScript"],
+    "projecturl": "https://whenigettoprison.org/"
   },
   {
-    "image": "assets/images/riteplumbing.png",
-    "title": "Rite Plumbing NYC",
-    "desc": "Built a responsive, user-friendly website for Rite Plumbing NYC using Elementor and Contact Form 7. The site features easy navigation and a custom contact form to streamline customer inquiries.",
-    "tools": ["Elementor Pro", "Contact Form-7", "Responsive Design"],
-    "projecturl": "https://riteplumbingnyc.com/"
+    "image": null,
+    "title": "Hyperspace Props",
+    "overview": "WooCommerce and community platform with location-based subscription pricing.",
+    "contributions": "Contributed to USA/non-USA subscription pricing logic and the integration of BuddyPress with WooCommerce Subscriptions.",
+    "features": ["Location-based subscription pricing", "WooCommerce Subscriptions", "BuddyPress community features", "Unified member experience"],
+    "tools": ["WooCommerce", "WooCommerce Subscriptions", "BuddyPress", "PHP", "UX Builder"],
+    "projecturl": "https://hyperspaceprops.com/"
   },
   {
     "image": "assets/images/mommultivendor.png",
-    "title": "Multi-Vendor Marketplace",
-    "desc": "Set up a multi-vendor marketplace for MomSpace, integrating with Printful for on-demand printing. Created custom filters for better product navigation and ensured designs matched the brand’s visual identity.",
-    "tools": ["Elementor Pro", "Dokan", "Printful", "AJAX Based Location Filters & Product Search", "Payment Gateways", "Responsive Design","PHP", "CSS","JavaScript"],
+    "title": "Momboss Space Marketplace",
+    "overview": "Multi-vendor marketplace with Printful integration and custom product discovery features.",
+    "contributions": "Contributed to WCFM Marketplace configuration, Printful integration, and custom PHP/JavaScript filtering for products and locations.",
+    "features": ["Multi-vendor workflows", "Printful integration", "AJAX location filters", "Product search"],
+    "tools": ["Elementor", "WCFM Marketplace", "Printful", "PHP", "JavaScript", "AJAX"],
     "projecturl": "https://momboss.space/"
   },
-    {
-    "image": "assets/images/clickfunnelpage.png",
-    "title": "Landing Page Design",
-    "desc": "Designed a high-converting landing page for Calmesawc using ClickFunnels, focusing on user engagement and seamless lead capture.",
-    "tools": ["Click Funnel", "Responsive Design"],
-    "projecturl": "https://www.calmesawc.com/"
+  {
+    "image": null,
+    "title": "Verizen Coaching",
+    "overview": "Online coaching and course platform with recurring WooCommerce access.",
+    "contributions": "Contributed to Tutor LMS configuration, instructor and student areas, course enrollment, WooCommerce checkout, and recurring billing with custom PHP adjustments.",
+    "features": ["Instructor profiles", "Student dashboards", "Course modules", "Subscription-based enrollment", "Customized checkout"],
+    "tools": ["Elementor Pro", "Tutor LMS", "WooCommerce", "SUMO Subscriptions", "PHP"],
+    "projecturl": "https://verizencoaching.au/"
+  },
+  {
+    "image": "assets/images/codedcrime.png",
+    "title": "Coded Crime",
+    "overview": "Privacy-focused crime reporting directory with partial-identity submissions and search.",
+    "contributions": "Contributed to frontend submission forms, privacy-aware data handling, display logic, and custom PHP search functionality.",
+    "features": ["Hint-based reporting", "Partial-identity submissions", "Privacy rules", "Search functionality"],
+    "tools": ["Formidable Forms", "Custom PHP", "Elementor"],
+    "projecturl": "https://codedcrime.com/"
+  },
+  {
+    "image": "assets/images/advancesecurity.png",
+    "title": "Advanced Professional Security",
+    "overview": "Responsive WordPress website converted from Figma designs with a state-based job board.",
+    "contributions": "Contributed to the responsive WordPress implementation and JazzHR integration that helps applicants find job openings by location.",
+    "features": ["Figma-to-WordPress implementation", "Responsive layouts", "State-based job listings", "JazzHR integration"],
+    "tools": ["WordPress", "Figma", "PHP", "JavaScript", "JazzHR API"],
+    "projecturl": "https://www.advancedprofessionalsecurity.com/"
   }
 ]

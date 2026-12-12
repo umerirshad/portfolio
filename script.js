@@ -27,6 +27,7 @@ function initializePortfolio() {
   initNavigation();
   initMobileMenu();
   initBackToTop();
+  initProjectModal();
   loadProjects();
   initContactForm();
   initAccessibility();
@@ -46,7 +47,6 @@ window.addEventListener('load', function() {
     onComplete: function() {
       document.getElementById('loadingOverlay').style.display = 'none';
       initAnimations();
-      initSkillBars();
       showNavbar();
     }
   });
@@ -317,30 +317,6 @@ function initAnimations() {
 // SKILL BARS ANIMATION
 // ==========================================================================
 
-function initSkillBars() {
-  const skillBars = document.querySelectorAll('.skill-progress');
-  
-  const skillObserver = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const progressBar = entry.target;
-        const targetWidth = progressBar.dataset.width;
-        
-        gsap.to(progressBar, {
-          width: targetWidth,
-          duration: 1.5,
-          ease: 'power2.out',
-          delay: Math.random() * 0.3 // Small random delay for stagger effect
-        });
-        
-        skillObserver.unobserve(progressBar);
-      }
-    });
-  }, { threshold: 0.3 });
-  
-  skillBars.forEach(bar => skillObserver.observe(bar));
-}
-
 // ==========================================================================
 // PROJECT LOADING FUNCTIONS
 // ==========================================================================
@@ -391,31 +367,14 @@ function createProjectCard(project) {
   card.className = 'project-card';
   card.setAttribute('tabindex', '0');
   card.setAttribute('role', 'button');
-  card.setAttribute('aria-label', `View project: ${project.title}`);
-  
-  // Add click and keyboard handlers
-  const handleProjectOpen = () => {
-    if (project.projecturl && project.projecturl !== '#') {
-      // Add click animation
-      gsap.to(card, {
-        scale: 0.95,
-        duration: 0.1,
-        yoyo: true,
-        repeat: 1,
-        onComplete: () => {
-          window.open(project.projecturl, '_blank', 'noopener,noreferrer');
-        }
-      });
-    } else {
-      showNotification('Project link coming soon!', 'info');
-    }
-  };
-  
-  card.addEventListener('click', handleProjectOpen);
+  card.setAttribute('aria-label', `View case study: ${project.title}`);
+
+  const openCaseStudy = () => openProjectModal(project, card);
+  card.addEventListener('click', openCaseStudy);
   card.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') {
       e.preventDefault();
-      handleProjectOpen();
+      openCaseStudy();
     }
   });
   
@@ -423,21 +382,121 @@ function createProjectCard(project) {
   const toolsHTML = project.tools.map(tool => 
     `<span class="tool-tag"><i class="fas fa-tag" aria-hidden="true"></i>${tool}</span>`
   ).join('');
+
+  const featuresHTML = project.features.slice(0, 3).map(feature => `<span class="project-highlight">${feature}</span>`).join('');
+  const placeholderIcons = {
+    'Spot-A-Park': 'fa-square-parking',
+    'Custom Video Library': 'fa-photo-film',
+    'Vision2Impact Custom Plugin': 'fa-puzzle-piece',
+    'WooCommerce Subscription File Submission System': 'fa-file-arrow-up',
+    'BloomNet WooCommerce Integration': 'fa-plug',
+    'Hyperspace Props': 'fa-users',
+    'Verizen Coaching': 'fa-graduation-cap',
+    'Coded Crime': 'fa-user-secret'
+  };
+  const placeholderClass = project.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  const placeholderIcon = placeholderIcons[project.title] || 'fa-code';
+  const imageHTML = project.image
+    ? `<img src="${project.image}" alt="${project.title} project screenshot" loading="lazy">`
+    : `<div class="project-image-placeholder project-placeholder-${placeholderClass}" aria-label="No project screenshot available"><i class="fas ${placeholderIcon}" aria-hidden="true"></i><span>Technical project</span></div>`;
+  const statusHTML = project.status ? `<span class="project-status">${project.status}</span>` : '';
   
   card.innerHTML = `
     <div class="project-image">
-      <img src="${project.image}" alt="${project.title} project screenshot" loading="lazy">
+      ${imageHTML}
     </div>
     <div class="project-info">
-      <h3>${project.title}</h3>
-      <p>${project.desc}</p>
-      <div class="project-tools" aria-label="Technologies used">
-        ${toolsHTML}
-      </div>
+      <div class="project-title-row"><h3>${project.title}</h3>${statusHTML}</div>
+      <p>${project.overview}</p>
+      <div class="project-highlights" aria-label="Key features">${featuresHTML}</div>
+      <div class="project-tools" aria-label="Technologies used">${toolsHTML}</div>
+      <span class="project-card-cta">View case study <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
     </div>
   `;
-  
+
   return card;
+}
+
+function initProjectModal() {
+  const modal = document.getElementById('projectModal');
+  if (!modal) return;
+
+  modal.querySelectorAll('[data-modal-close]').forEach((element) => {
+    element.addEventListener('click', closeProjectModal);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') {
+      closeProjectModal();
+      return;
+    }
+
+    if (event.key === 'Tab' && modal.getAttribute('aria-hidden') === 'false') {
+      const focusable = modal.querySelectorAll('button, a[href]');
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+}
+
+function openProjectModal(project, sourceCard) {
+  const modal = document.getElementById('projectModal');
+  const content = document.getElementById('projectModalContent');
+  if (!modal || !content) return;
+
+  const featureList = (items) => items && items.length
+    ? `<ul class="project-modal-list">${items.map(item => `<li>${item}</li>`).join('')}</ul>`
+    : '';
+  const liveLink = project.projecturl
+    ? `<a class="project-link" href="${project.projecturl}" target="_blank" rel="noopener noreferrer">View Live Website <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>`
+    : '';
+  const githubLink = project.githuburl
+    ? `<a class="project-link project-link-secondary" href="${project.githuburl}" target="_blank" rel="noopener noreferrer">View GitHub Repository <i class="fab fa-github" aria-hidden="true"></i></a>`
+    : '';
+  const image = project.image ? `<div class="project-modal-image"><img src="${project.image}" alt="${project.title} project screenshot"></div>` : '';
+  const status = project.status ? `<span class="project-status">${project.status}</span>` : '';
+  const ownership = project.ownership ? `<p class="project-ownership"><i class="fas fa-users" aria-hidden="true"></i>${project.ownership}</p>` : '';
+  const currentWork = project.implementedFeatures
+    ? `<div class="project-modal-section"><h3>Implemented / Current Work</h3>${featureList(project.implementedFeatures)}</div>`
+    : '';
+  const plannedWork = project.plannedFeatures
+    ? `<div class="project-modal-section"><h3>Planned Features</h3>${featureList(project.plannedFeatures)}</div>`
+    : '';
+
+  content.innerHTML = `
+    ${image}
+    <div class="project-modal-heading"><h2 id="projectModalTitle">${project.title}</h2>${status}</div>
+    ${ownership}
+    <div class="project-modal-section"><h3>Project Overview</h3><p>${project.overview}</p></div>
+    <div class="project-modal-section"><h3>Technical Contributions</h3><p>${project.contributions}</p></div>
+    ${currentWork}
+    ${plannedWork}
+    <div class="project-modal-section"><h3>Key Features</h3>${featureList(project.features)}</div>
+    <div class="project-modal-section"><h3>Technology Stack</h3><div class="project-tools">${project.tools.map(tool => `<span class="tool-tag"><i class="fas fa-tag" aria-hidden="true"></i>${tool}</span>`).join('')}</div></div>
+    ${liveLink || githubLink ? `<div class="project-actions">${liveLink}${githubLink}</div>` : ''}
+  `;
+
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('modal-open');
+  modal._returnFocusElement = sourceCard;
+  modal.querySelector('.project-modal-close').focus();
+}
+
+function closeProjectModal() {
+  const modal = document.getElementById('projectModal');
+  if (!modal) return;
+
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('modal-open');
+  if (modal._returnFocusElement) modal._returnFocusElement.focus();
 }
 
 function showProjectsError() {
@@ -685,12 +744,13 @@ function dismissNotification(notification) {
 // CV DOWNLOAD FUNCTION
 // ==========================================================================
 
-function downloadCV() {
+function downloadCV(event) {
   // Create download notification
   showNotification('CV download started! Check your downloads folder.', 'success');
   
   // Animate button
-  const downloadBtn = event.target.closest('.btn-primary');
+  const downloadBtn = event && event.target ? event.target.closest('.btn-primary') : null;
+  if (!downloadBtn) return;
   gsap.to(downloadBtn, {
     duration: 0.3,
     scale: 1.05,
@@ -700,10 +760,9 @@ function downloadCV() {
   });
   
   // Create a temporary link for download
-  // Replace with actual CV file path
   const link = document.createElement('a');
-  link.href = 'assets/resume/Umer_Irshad_WordPress_Dev_Exp_3Years.pdf'; // Update this path
-  link.download = 'Umer-Irshad-WordPress-Developer-CV.pdf';
+  link.href = 'assets/resume/Umer_Irshad_Senior_WordPress_WooCommerce_Developer_CV_Updated_01.docx';
+  link.download = 'Umer-Irshad-Senior-WordPress-WooCommerce-Developer-CV.docx';
   link.style.display = 'none';
   document.body.appendChild(link);
   
@@ -721,33 +780,6 @@ function downloadCV() {
 // ==========================================================================
 // SCROLL TO CONTACT FUNCTION
 // ==========================================================================
-
-function scrollToContact() {
-  const contactSection = document.getElementById('contact');
-  if (contactSection) {
-    contactSection.scrollIntoView({
-      behavior: 'smooth',
-      block: 'start'
-    });
-    
-    // Update nav active state
-    document.querySelectorAll('.nav-link').forEach(link => {
-      link.classList.remove('active');
-    });
-    const contactNavLink = document.querySelector('.nav-link[href="#contact"]');
-    if (contactNavLink) {
-      contactNavLink.classList.add('active');
-    }
-    
-    // Focus first form field for accessibility
-    setTimeout(() => {
-      const firstInput = contactSection.querySelector('input');
-      if (firstInput) {
-        firstInput.focus();
-      }
-    }, 800);
-  }
-}
 
 // ==========================================================================
 // ROTATING ICONS FUNCTIONALITY (Enhanced)

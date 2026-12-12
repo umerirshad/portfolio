@@ -3,9 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Senior WordPress and WooCommerce Developer with 4+ years of experience in custom PHP, plugin development, REST API integrations, and website performance optimization.">    <meta name="keywords" content="WordPress Developer, WooCommerce, Custom Themes, Plugin Development, Elementor">
+    <meta name="description" content="I'm a WordPress and WooCommerce developer with 4+ years of hands-on experience building and maintaining production websites. I specialize in custom PHP development, plugin development, WooCommerce solutions, REST API integrations, and performance optimization.">
+    <meta name="keywords" content="WordPress Developer, WooCommerce, Custom Themes, Plugin Development, Elementor">
     <meta name="author" content="Umer Irshad">
     <title>Umer Irshad | Senior WordPress & WooCommerce Developer</title>
+    <link rel="canonical" href="https://umerirshad.github.io/portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Umer Irshad Portfolio">
+    <meta property="og:url" content="https://umerirshad.github.io/portfolio/">
+    <meta property="og:title" content="Umer Irshad | Senior WordPress & WooCommerce Developer">
+    <meta property="og:description" content="Senior WordPress and WooCommerce Developer with 4+ years of production experience in custom PHP, plugin development, REST API integrations, and performance optimization.">
+    <meta property="og:image" content="https://umerirshad.github.io/portfolio/assets/images/cybersecurity.png">
+    <meta property="og:image:alt" content="Umer Irshad WordPress development portfolio project">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1800">
+    <meta property="og:image:height" content="760">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Umer Irshad | Senior WordPress & WooCommerce Developer">
+    <meta name="twitter:description" content="Senior WordPress and WooCommerce Developer with 4+ years of production experience in custom PHP, plugin development, REST API integrations, and performance optimization.">
+    <meta name="twitter:image" content="https://umerirshad.github.io/portfolio/assets/images/cybersecurity.png">
+    <meta name="twitter:image:alt" content="Umer Irshad WordPress development portfolio project">
     <link href="favicon.png" rel="icon" type="image/png">
     
     <!-- Preload critical resources -->
@@ -43,6 +60,7 @@
                 <li><a href="#services" class="nav-link">Services</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#code-samples" class="nav-link">Code Samples</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
         </div>
@@ -56,30 +74,22 @@
                     <h1>Hi, I'm <span class="highlight">Umer Irshad</span></h1>
                     <div class="title">Senior WordPress & WooCommerce Developer</div>
                     <div class="description">
-                        I'm a WordPress and WooCommerce developer with 4+ years of hands-on experience building and maintaining production websites. I specialize in custom PHP development, plugins, WooCommerce solutions, REST API integrations, and performance optimization. I enjoy solving complex technical problems and building reliable solutions that meet business needs.
+                        I'm a WordPress and WooCommerce developer with 4+ years of hands-on experience building and maintaining production websites. I specialize in custom PHP development, plugin development, WooCommerce solutions, REST API integrations, and performance optimization. I focus on solving complex technical problems and building reliable solutions that meet business needs.
                     </div>
                     <div class="hero-buttons">
-                        <button class="btn-primary" onclick="downloadCV()">
+                        <button class="btn-primary" onclick="downloadCV(event)">
                             <i class="fas fa-download" aria-hidden="true"></i>
                             Download CV
                         </button>
-                        <button class="btn-secondary" onclick="scrollToContact()">
-                            <i class="fas fa-envelope" aria-hidden="true"></i>
-                            Let's Talk
-                        </button>
+                        <a class="btn-secondary" href="#projects">
+                            <i class="fas fa-folder-open" aria-hidden="true"></i>
+                            View Projects
+                        </a>
                     </div>
                     <div class="hero-stats">
                         <div class="stat">
-                            <span class="stat-number">50+</span>
-                            <span class="stat-label">Projects</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">3+</span>
+                            <span class="stat-number">4+</span>
                             <span class="stat-label">Years</span>
-                        </div>
-                        <div class="stat">
-                            <span class="stat-number">100%</span>
-                            <span class="stat-label">Satisfaction</span>
                         </div>
                     </div>
                 </div>
@@ -124,45 +134,45 @@
             <div class="services-grid">
                 <div class="service-item" tabindex="0">
                     <div class="service-icon">
-                        <i class="fas fa-palette" aria-hidden="true"></i>
+                        <i class="fas fa-code" aria-hidden="true"></i>
                     </div>
-                    <h3>Custom Design</h3>
-                    <p>Beautiful, responsive WordPress themes designed from scratch to match your brand identity and user experience goals.</p>
+                    <h3>Custom WordPress Development</h3>
+                    <p>Custom themes, plugins, post types, ACF fields, and PHP features built with WordPress hooks and filters.</p>
                 </div>
                 <div class="service-item" tabindex="0">
                     <div class="service-icon">
                         <i class="fas fa-shopping-cart" aria-hidden="true"></i>
                     </div>
-                    <h3>WooCommerce</h3>
-                    <p>Complete e-commerce solutions with custom payment gateways, inventory management, and conversion optimization.</p>
+                    <h3>WooCommerce Development</h3>
+                    <p>Custom checkout workflows, subscriptions, memberships, payment integrations, marketplaces, and business-specific features.</p>
                 </div>
                 <div class="service-item" tabindex="0">
                     <div class="service-icon">
                         <i class="fas fa-plug" aria-hidden="true"></i>
                     </div>
-                    <h3>Plugin Development</h3>
-                    <p>Custom WordPress plugins for unique functionality requirements, built with WordPress coding standards.</p>
-                </div>
-                <div class="service-item" tabindex="0">
-                    <div class="service-icon">
-                        <i class="fas fa-paint-brush" aria-hidden="true"></i>
-                    </div>
-                    <h3>Theme Development</h3>
-                    <p>From scratch theme development with modern coding standards, SEO optimization, and performance focus.</p>
+                    <h3>API &amp; Third-Party Integrations</h3>
+                    <p>REST APIs, webhooks, payment gateways, SMS notifications, and integrations with external platforms.</p>
                 </div>
                 <div class="service-item" tabindex="0">
                     <div class="service-icon">
                         <i class="fas fa-graduation-cap" aria-hidden="true"></i>
                     </div>
-                    <h3>LMS Setup</h3>
-                    <p>Learning management systems with Tutor LMS and LearnDash, including course management and certificates.</p>
+                    <h3>LMS &amp; Membership Solutions</h3>
+                    <p>LearnDash, Tutor LMS, membership systems, restricted content, and custom user dashboards.</p>
                 </div>
                 <div class="service-item" tabindex="0">
                     <div class="service-icon">
-                        <i class="fas fa-tachometer-alt" aria-hidden="true"></i>
+                        <i class="fas fa-shield-halved" aria-hidden="true"></i>
                     </div>
-                    <h3>Performance Optimization</h3>
-                    <p>Speed optimization, caching implementation, and Core Web Vitals improvements for better user experience.</p>
+                    <h3>Performance &amp; Security</h3>
+                    <p>Optimization, caching, Core Web Vitals, troubleshooting, secure development, and plugin conflict resolution.</p>
+                </div>
+                <div class="service-item" tabindex="0">
+                    <div class="service-icon">
+                        <i class="fas fa-screwdriver-wrench" aria-hidden="true"></i>
+                    </div>
+                    <h3>Website Maintenance &amp; Support</h3>
+                    <p>Production maintenance, debugging, updates, migrations, and ongoing technical improvements.</p>
                 </div>
             </div>
         </section>
@@ -175,182 +185,73 @@
             </div>
             <div class="skills-grid">
                 <div class="skill-category">
-                    <h3><i class="fas fa-code" aria-hidden="true"></i> Development</h3>
+                    <h3><i class="fas fa-code" aria-hidden="true"></i> Core Development</h3>
                     <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">Theme Development & Customization</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Plugin Development</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="80%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Custom Post Types</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Database Management</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">WordPress Multisite</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
+                        <div class="skill-item"><span class="skill-name">PHP</span></div>
+                        <div class="skill-item"><span class="skill-name">JavaScript / jQuery</span></div>
+                        <div class="skill-item"><span class="skill-name">MySQL</span></div>
+                        <div class="skill-item"><span class="skill-name">HTML5</span></div>
+                        <div class="skill-item"><span class="skill-name">CSS3 / SCSS</span></div>
                     </div>
                 </div>
                 
                 <div class="skill-category">
-                    <h3><i class="fas fa-palette" aria-hidden="true"></i> Design & Tools</h3>
+                    <h3><i class="fab fa-wordpress" aria-hidden="true"></i> WordPress Development</h3>
                     <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">Elementor / Divi / WP Bakery</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Responsive Design</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Bootstrap</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">CSS & SASS</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Figma & PSD</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85%"></div>
-                            </div>
-                        </div>
+                        <div class="skill-item"><span class="skill-name">Custom Plugin Development</span></div>
+                        <div class="skill-item"><span class="skill-name">Theme Development &amp; Customization</span></div>
+                        <div class="skill-item"><span class="skill-name">WordPress Hooks &amp; Filters</span></div>
+                        <div class="skill-item"><span class="skill-name">Custom Post Types &amp; Taxonomies</span></div>
+                        <div class="skill-item"><span class="skill-name">Advanced Custom Fields</span></div>
+                        <div class="skill-item"><span class="skill-name">WordPress AJAX</span></div>
+                        <div class="skill-item"><span class="skill-name">REST API Integration</span></div>
                     </div>
                 </div>
 
                 <div class="skill-category">
-                    <h3><i class="fas fa-shopping-cart" aria-hidden="true"></i> E-Commerce</h3>
+                    <h3><i class="fas fa-shopping-cart" aria-hidden="true"></i> WooCommerce</h3>
                     <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">WooCommerce Development</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Payment Gateway Integration</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">WooCommerce Subscriptions</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Multi-Vendor Marketplace</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">E-commerce Analytics</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="80%"></div>
-                            </div>
-                        </div>
+                        <div class="skill-item"><span class="skill-name">Custom Checkout Workflows</span></div>
+                        <div class="skill-item"><span class="skill-name">WooCommerce Hooks &amp; Filters</span></div>
+                        <div class="skill-item"><span class="skill-name">Subscriptions &amp; Memberships</span></div>
+                        <div class="skill-item"><span class="skill-name">Payment Gateway Integration</span></div>
+                        <div class="skill-item"><span class="skill-name">Multi-Vendor Marketplaces</span></div>
                     </div>
                 </div>
 
                 <div class="skill-category">
-                    <h3><i class="fas fa-tools" aria-hidden="true"></i> WordPress Tools</h3>
+                    <h3><i class="fas fa-plug" aria-hidden="true"></i> Integrations</h3>
                     <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">ACF Pro</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">WPML</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="95%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">SMTP</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Backup / Migration</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Wordfence & Sucuri Security</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85%"></div>
-                            </div>
-                        </div>
+                        <div class="skill-item"><span class="skill-name">Stripe</span></div>
+                        <div class="skill-item"><span class="skill-name">PayPal</span></div>
+                        <div class="skill-item"><span class="skill-name">Twilio</span></div>
+                        <div class="skill-item"><span class="skill-name">Vimeo API</span></div>
+                        <div class="skill-item"><span class="skill-name">Wistia</span></div>
+                        <div class="skill-item"><span class="skill-name">JazzHR</span></div>
                     </div>
                 </div>
 
                 <div class="skill-category">
-                    <h3><i class="fas fa-user-plus" aria-hidden="true"></i> Membership Tools</h3>
+                    <h3><i class="fas fa-tools" aria-hidden="true"></i> Tools &amp; Platforms</h3>
                     <div class="skill-items">
-                        <div class="skill-item">
-                            <span class="skill-name">Paid Membership</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Woo Membership</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">MemberPress</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">BuddyPress</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="100%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <span class="skill-name">Restrict Content Pro</span>
-                            <div class="skill-bar">
-                                <div class="skill-progress" data-width="85%"></div>
-                            </div>
-                        </div>
+                        <div class="skill-item"><span class="skill-name">Git &amp; GitHub</span></div>
+                        <div class="skill-item"><span class="skill-name">Elementor Pro</span></div>
+                        <div class="skill-item"><span class="skill-name">LearnDash</span></div>
+                        <div class="skill-item"><span class="skill-name">Tutor LMS</span></div>
+                        <div class="skill-item"><span class="skill-name">Paid Memberships Pro</span></div>
+                        <div class="skill-item"><span class="skill-name">WordPress Multisite</span></div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-gauge-high" aria-hidden="true"></i> Performance &amp; Maintenance</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span class="skill-name">Core Web Vitals</span></div>
+                        <div class="skill-item"><span class="skill-name">Caching &amp; Speed Optimization</span></div>
+                        <div class="skill-item"><span class="skill-name">Debugging &amp; Troubleshooting</span></div>
+                        <div class="skill-item"><span class="skill-name">Website Security</span></div>
+                        <div class="skill-item"><span class="skill-name">Website Migration</span></div>
+                        <div class="skill-item"><span class="skill-name">Production Maintenance</span></div>
                     </div>
                 </div>
             </div>
@@ -371,11 +272,69 @@
             </div>
         </section>
 
+        <!-- Code Samples Section -->
+        <section id="code-samples" class="code-samples">
+            <div class="section-header">
+                <h2>Code Samples</h2>
+                <p>Selected public development samples from my personal GitHub. Much of my recent production work is maintained in company repositories through CodesFix.</p>
+                <a class="code-profile-link" href="https://github.com/umerirshad" target="_blank" rel="noopener noreferrer">
+                    View personal GitHub profile <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+            </div>
+            <div class="code-samples-grid">
+                <article class="code-sample-card">
+                    <div class="code-sample-icon"><i class="fab fa-elementor" aria-hidden="true"></i></div>
+                    <div class="code-sample-content">
+                        <h3>Wistia Video Card Elementor</h3>
+                        <p>An Elementor-focused component for presenting Wistia video content in a reusable card format.</p>
+                        <div class="code-sample-tags" aria-label="Technologies used">
+                            <span class="tool-tag">Elementor</span>
+                            <span class="tool-tag">Wistia</span>
+                            <span class="tool-tag">WordPress</span>
+                        </div>
+                        <a class="code-sample-link" href="https://github.com/umerirshad/wistia-video-card-elementor" target="_blank" rel="noopener noreferrer">
+                            View Source Code <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="code-sample-card">
+                    <div class="code-sample-icon"><i class="fab fa-wordpress" aria-hidden="true"></i></div>
+                    <div class="code-sample-content">
+                        <h3>Frontend Post Management</h3>
+                        <p>WordPress functionality for managing posts through a frontend workflow instead of the standard dashboard.</p>
+                        <div class="code-sample-tags" aria-label="Technologies used">
+                            <span class="tool-tag">WordPress</span>
+                            <span class="tool-tag">Frontend</span>
+                            <span class="tool-tag">Post Management</span>
+                        </div>
+                        <a class="code-sample-link" href="https://github.com/umerirshad/frontend-post-management" target="_blank" rel="noopener noreferrer">
+                            View Source Code <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+                <article class="code-sample-card">
+                    <div class="code-sample-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+                    <div class="code-sample-content">
+                        <h3>NS Cloner Extra Fields</h3>
+                        <p>Extension focused on adding extra field handling to the NS Cloner WordPress workflow.</p>
+                        <div class="code-sample-tags" aria-label="Technologies used">
+                            <span class="tool-tag">WordPress</span>
+                            <span class="tool-tag">NS Cloner</span>
+                            <span class="tool-tag">Extra Fields</span>
+                        </div>
+                        <a class="code-sample-link" href="https://github.com/umerirshad/NS-Cloner-Extra-Fields" target="_blank" rel="noopener noreferrer">
+                            View Source Code <i class="fab fa-github" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <!-- Contact Section -->
         <section id="contact" class="contact">
             <div class="section-header">
-                <h2>Let's Work Together</h2>
-                <p>Ready to bring your WordPress project to life? Get in touch!</p>
+                <h2>Let's Connect</h2>
+                <p>I'm open to remote WordPress and WooCommerce development opportunities, particularly roles involving custom development, technical problem-solving, and long-term product or website maintenance.</p>
             </div>
             <div class="contact-content">
                 <div class="contact-info">
@@ -385,16 +344,7 @@
                         </div>
                         <div class="contact-details">
                             <h4>Email</h4>
-                            <a href="mailto:umerirshad722@yahoo.com">umerirshad722@yahoo.com</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="contact-icon">
-                           <i class="fa-brands fa-whatsapp"></i>
-                        </div>
-                        <div class="contact-details">
-                            <h4>Phone</h4>
-                            <a href="https://wa.me/923106190392">+92 310 619 0392</a>
+                            <a href="mailto:umerirshaddev@gmail.com">umerirshaddev@gmail.com</a>
                         </div>
                     </div>
                     <div class="contact-item">
@@ -403,7 +353,16 @@
                         </div>
                         <div class="contact-details">
                             <h4>Location</h4>
-                            <span>Bahawalpur, Punjab, Pakistan</span>
+                            <span>Pakistan</span>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-briefcase" aria-hidden="true"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Availability</h4>
+                            <span>Open to remote opportunities</span>
                         </div>
                     </div>
                     <div class="contact-item">
@@ -417,14 +376,11 @@
                                 <a href="https://github.com/umerirshad" class="social-link" aria-label="GitHub">
                                     <i class="fab fa-github" aria-hidden="true"></i>
                                 </a>
-                                <a href="https://x.com/UmerIrshadWPDev" class="social-link" aria-label="Twitter">
-                                    <i class="fab fa-twitter" aria-hidden="true"></i>
-                                </a>
                             </div>
                     </div>
                 </div>
                 
-                <form class="contact-form" id="contactForm" action="https://formspree.io/f/mgvlepad" method="POST" novalidate>
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/mgvlepad" method="POST" aria-label="Contact form for remote opportunities" novalidate>
                     <div class="form-group">
                         <label for="name">Full Name *</label>
                         <input type="text" id="name" name="name" required aria-required="true">
@@ -438,8 +394,8 @@
                         <input type="text" id="subject" name="subject" required aria-required="true">
                     </div>
                     <div class="form-group">
-                        <label for="message">Project Details *</label>
-                        <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="Tell me about your project requirements..."></textarea>
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="Tell me about the role, collaboration, or opportunity you'd like to discuss..."></textarea>
                     </div>
                     <button type="submit" class="btn-primary">
                         <i class="fas fa-paper-plane" aria-hidden="true"></i>
@@ -449,6 +405,17 @@
             </div>
 
         </section>
+    </div>
+
+    <!-- Project Case Study Modal -->
+    <div class="project-modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+        <div class="project-modal-backdrop" data-modal-close></div>
+        <div class="project-modal-dialog" role="document">
+            <button class="project-modal-close" type="button" aria-label="Close project case study" data-modal-close>
+                <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+            <div id="projectModalContent"></div>
+        </div>
     </div>
 
     <!-- Back to Top Button -->
