@@ -825,9 +825,14 @@ body.modal-open {
 }
 
 .skill-items {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
   gap: var(--spacing-sm);
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: var(--spacing-xs);
+  scrollbar-width: thin;
 }
 
 .skill-item {
@@ -835,6 +840,8 @@ body.modal-open {
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: var(--radius-md);
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 .skill-name {
