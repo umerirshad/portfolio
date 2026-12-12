@@ -75,7 +75,7 @@
     "projecturl": "https://whenigettoprison.org/"
   },
   {
-    "image": null,
+    "image": "assets/images/hyperspaceprops.png",
     "title": "Hyperspace Props",
     "overview": "WooCommerce and community platform with location-based subscription pricing.",
     "contributions": "Contributed to USA/non-USA subscription pricing logic and the integration of BuddyPress with WooCommerce Subscriptions.",
